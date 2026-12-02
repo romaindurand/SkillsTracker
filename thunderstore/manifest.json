@@ -1,7 +1,7 @@
 {
   "name": "SkillsTracker",
-  "version_number": "1.0.0",
-  "website_url": "",
+  "version_number": "1.0.1",
+  "website_url": "https://github.com/romaindurand/SkillsTracker",
   "description": "Track skill XP in the status HUD. Pin skills in the Skills window or show recent gains for five seconds, with configurable XP and percentage views.",
   "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
 }

@@ -11,7 +11,7 @@ namespace SkillsTracker
     public sealed class Plugin : BaseUnityPlugin
     {
         private const string Guid = "fr.romaindurand.skillstracker";
-        private const string Version = "1.0.0";
+        private const string Version = "1.0.1";
         private const string PinsKey = Guid + ".pins";
 
         private static Plugin instance;

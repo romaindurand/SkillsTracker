@@ -125,13 +125,15 @@ namespace SkillsTracker
                     icon.enabled = icon.sprite;
 
                 bool languageChanged = currentLanguage != language;
-                if (languageChanged || type != skillType)
+                int skillLevel = (int)skill.m_level;
+                if (languageChanged || type != skillType || (int)level != skillLevel)
                 {
                     language = currentLanguage;
                     type = skillType;
                     string key = "skill_" + skillType.ToString().ToLowerInvariant();
                     string localized = Localization.instance.Localize("$" + key);
-                    name.text = localized == "[" + key + "]" ? skillType.ToString() : localized;
+                    string skillName = localized == "[" + key + "]" ? skillType.ToString() : localized;
+                    name.text = $"{skillName} ({skillLevel})";
                 }
 
                 if (languageChanged || mode != display || level != skill.m_level || accumulator != skill.m_accumulator)
